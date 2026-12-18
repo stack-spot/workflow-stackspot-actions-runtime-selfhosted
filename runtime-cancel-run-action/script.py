@@ -1,7 +1,6 @@
 import os
 from oscli.core.http import post_with_authorization
 
-
 STK_RUNTIME_MANAGER_DOMAIN = os.getenv(
     "STK_RUNTIME_MANAGER_DOMAIN", "https://runtime-manager.v1.stackspot.com"
 )
